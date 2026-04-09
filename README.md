@@ -1,5 +1,8 @@
 # [ICRA 2026] NovaFlow: Zero-Shot Manipulation via Actionable Flow from Generated Videos
 
+> [!IMPORTANT]
+> This repository has moved from [`bdaiinstitute/NovaFlow`](https://github.com/bdaiinstitute/NovaFlow) to [`rai-opensource/NovaFlow`](https://github.com/rai-opensource/NovaFlow).
+
 **Authors:** [Hongyu Li*](https://lhy.xyz/), [Lingfeng Sun*](https://lingfeng.moe/), [Yafei Hu](https://jeffreyyh.github.io/), [Duy Ta](https://www.linkedin.com/in/duynguyen-ta), [Jennifer Barry](https://www.linkedin.com/in/jennifer-barry-742a0799/), [George Konidaris](https://cs.brown.edu/people/gdk/), [Jiahui Fu](https://jiahui-fu.github.io/) 
 
 **Affiliations:** Robotics and AI Institute, Brown University  
